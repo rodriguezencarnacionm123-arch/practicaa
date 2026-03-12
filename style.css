@@ -1,0 +1,50 @@
+0body {
+  background: linear-gradient(135deg, #141e30, #243b55);
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  height: 100vh;
+  margin: 0;
+}
+
+/* CONTENEDOR */
+.media-container {
+  background: #0f172a;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.6);
+  width: 360px;
+  text-align: center;
+  color: #fff;
+}
+
+/* TITULO */
+.media-container h2 {
+  margin-bottom: 15px;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+/* AUDIO */
+audio {
+  width: 100%;
+  border-radius: 10px;
+  background-color: #1e293b;
+}
+
+/* VIDEO */
+video {
+  width: 100%;
+  border-radius: 14px;
+  border: 3px solid #38bdf8;
+  background-color: #000;
+}
+
+/* EFECTO HOVER */
+audio:hover,
+video:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
